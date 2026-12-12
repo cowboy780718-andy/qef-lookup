@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T01:14:57+00:00",
+ "generated": "2026-12-12T23:43:53+00:00",
  "stats": {
   "families": 41,
   "families_ok": 30,
@@ -184433,20 +184433,22 @@
     {
      "period_end": "2023-12-31",
      "tax_year": 2023,
-     "url": "https://www.mawer.com/assets/Documents/MAWE-Mawer-U.S.-Mid-Cap-Equity-Fund-PFIC-Reporting-Dec-31-2023.pdf",
+     "url": "https://web.archive.org/web/20240420040025/https://www.mawer.com/assets/Documents/MAWE-Mawer-U.S.-Mid-Cap-Equity-Fund-PFIC-Reporting-Dec-31-2023.pdf",
      "bytes": 74345,
      "sha256": "d241e534ad89a1fa",
      "confidence": 11,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2024-04-20"
     },
     {
      "period_end": "2022-12-31",
      "tax_year": 2022,
-     "url": "https://www.mawer.com/assets/Documents/MAWE-Mawer-U.S.-Mid-Cap-Equity-Fund-PFIC-Reporting-Dec-31-2022.pdf",
+     "url": "https://web.archive.org/web/20230606222324/https://www.mawer.com/assets/Documents/MAWE-Mawer-U.S.-Mid-Cap-Equity-Fund-PFIC-Reporting-Dec-31-2022.pdf",
      "bytes": 74162,
      "sha256": "496d9102651608eb",
      "confidence": 11,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2023-06-06"
     },
     {
      "period_end": "2022-04-30",
@@ -227921,7 +227923,7 @@
    "from_cache": 197,
    "requests": 12,
    "unchanged": 11,
-   "seconds": 18
+   "seconds": 17
   },
   {
    "id": "tdam",
@@ -227987,7 +227989,7 @@
    "from_cache": 12077,
    "requests": 572,
    "unchanged": 0,
-   "seconds": 198
+   "seconds": 200
   },
   {
    "id": "mawer",
@@ -228000,13 +228002,12 @@
    "candidates": 81,
    "message": "",
    "derived_names": 0,
-   "detail": "the Internet Archive's list of earlier statements could not be read tonight; it will be asked again",
    "delisted": 14,
-   "from_cache": 72,
-   "requests": 11,
+   "from_cache": 74,
+   "requests": 9,
    "unchanged": 0,
-   "archived": 9,
-   "seconds": 49
+   "archived": 11,
+   "seconds": 33
   },
   {
    "id": "cibc",
@@ -228019,12 +228020,11 @@
    "candidates": 20,
    "message": "",
    "derived_names": 0,
-   "detail": "the Internet Archive's list of earlier statements could not be read tonight; it will be asked again",
    "from_cache": 19,
    "requests": 1,
    "unchanged": 0,
    "archived": 17,
-   "seconds": 46
+   "seconds": 39
   },
   {
    "id": "blackrock-ishares-ca",
@@ -228052,7 +228052,7 @@
    "statements": 16,
    "candidates": 16,
    "message": "links only - the documents are not fetched: capitalgroup.com/robots.txt disallows /content, where every document is kept",
-   "seconds": 1
+   "seconds": 0
   },
   {
    "id": "fidelity-ca",
@@ -228068,8 +228068,8 @@
    "skipped_old": 36,
    "from_cache": 205,
    "requests": 8,
-   "unchanged": 5,
-   "seconds": 4
+   "unchanged": 7,
+   "seconds": 3
   },
   {
    "id": "ia-clarington",
@@ -228081,7 +228081,7 @@
    "statements": 80,
    "candidates": 80,
    "message": "links only - the documents are not fetched: iaclarington.com/robots.txt disallows /docs/, where every statement is kept",
-   "seconds": 1
+   "seconds": 0
   },
   {
    "id": "renaissance",
@@ -228156,10 +228156,10 @@
    "message": "",
    "derived_names": 0,
    "from_cache": 58,
-   "requests": 5,
-   "unchanged": 0,
+   "requests": 3,
+   "unchanged": 2,
    "archived": 43,
-   "seconds": 99
+   "seconds": 49
   },
   {
    "id": "globalx-ca",
@@ -228193,7 +228193,7 @@
    "from_cache": 75,
    "requests": 6,
    "unchanged": 5,
-   "seconds": 1427
+   "seconds": 1448
   },
   {
    "id": "sunlife-gi",
@@ -228309,9 +228309,9 @@
    "skipped_old": 4,
    "from_cache": 35,
    "requests": 6,
-   "unchanged": 2,
+   "unchanged": 1,
    "archived": 82,
-   "seconds": 22
+   "seconds": 4
   },
   {
    "id": "starlight",
@@ -228358,8 +228358,8 @@
    "derived_names": 0,
    "from_cache": 444,
    "requests": 31,
-   "unchanged": 0,
-   "seconds": 12
+   "unchanged": 23,
+   "seconds": 11
   },
   {
    "id": "sprott",
