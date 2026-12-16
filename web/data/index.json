@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T04:19:03+00:00",
+ "generated": "2026-12-16T03:34:33+00:00",
  "stats": {
   "families": 41,
-  "families_ok": 29,
-  "funds": 4855,
-  "statements": 16024,
+  "families_ok": 30,
+  "funds": 4898,
+  "statements": 16116,
   "years": [
    2026,
    2025,
@@ -228,8 +228,8 @@
    "caveat": null,
    "covers": null,
    "links_only": false,
-   "statement_count": 473,
-   "fund_count": 224
+   "statement_count": 565,
+   "fund_count": 267
   },
   {
    "id": "hamilton-etfs",
@@ -184382,11 +184382,12 @@
     {
      "period_end": "2022-04-30",
      "tax_year": 2022,
-     "url": "https://www.mawer.com/assets/Documents/MMGF-Mawer-Tax-Effective-Balanced-Fund-PFIC-Reporting-2022.pdf",
+     "url": "https://web.archive.org/web/20221127024915/https://www.mawer.com/assets/Documents/MMGF-Mawer-Tax-Effective-Balanced-Fund-PFIC-Reporting-2022.pdf",
      "bytes": 80874,
      "sha256": "404904c54869686e",
      "confidence": 10,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2022-11-27"
     }
    ],
    "duplicates_hidden": 1,
@@ -206397,6 +206398,236 @@
    ]
   },
   {
+   "id": "renaissance::axiom-all-equity-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom All Equity Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ae-en.pdf",
+     "bytes": 215401,
+     "sha256": "76a3adc03ba483a7",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-balanced-growth-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Balanced Growth Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/abg-en.pdf",
+     "bytes": 281146,
+     "sha256": "3df200eb284c6f2c",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-balanced-income-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Balanced Income Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/abi-en.pdf",
+     "bytes": 310413,
+     "sha256": "8e2e85bf926820c5",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-canadian-growth-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Canadian Growth Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/acgp-en.pdf",
+     "bytes": 205768,
+     "sha256": "e4d0faa236d2d99e",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-diversified-monthly-income-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Diversified Monthly Income Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/admip-en.pdf",
+     "bytes": 260611,
+     "sha256": "057bc20b9c1597b0",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-foreign-growth-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Foreign Growth Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/afgp-en.pdf",
+     "bytes": 209639,
+     "sha256": "6e3ac7ef00c8ee6a",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-global-growth-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Global Growth Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/aggp-en.pdf",
+     "bytes": 244445,
+     "sha256": "735167ff51c73f5a",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::axiom-long-term-growth-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Axiom Long-Term Growth Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/algp-en.pdf",
+     "bytes": 244647,
+     "sha256": "7d4b30ac5cdc1c77",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-1-5-year-laddered-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 1-5 Year Laddered Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/clbf-en.pdf",
+     "bytes": 127165,
+     "sha256": "0d20ec54c048e49f",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-1-5-year-u-s-laddered-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 1-5 Year U.S. Laddered Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/culbf-en.pdf",
+     "bytes": 116976,
+     "sha256": "a28694d07994032c",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::cibc-2025-investment-grade-bond-fund",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -206451,6 +206682,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctbb-en.pdf",
+     "bytes": 149621,
+     "sha256": "d9fb66796a60a72a",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/2026_inv_grd_bnd_EN.pdf",
@@ -206462,6 +206702,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -206474,6 +206715,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctud-en.pdf",
+     "bytes": 149666,
+     "sha256": "be95d370728bae4f",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/2026_us_inv_grd_bnd_EN.pdf",
@@ -206485,6 +206735,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -206497,6 +206748,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctvc-en.pdf",
+     "bytes": 149480,
+     "sha256": "bc9b5626d011bf57",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/2027_inv_grd_bnd_EN.pdf",
@@ -206508,6 +206768,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -206520,6 +206781,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctue-en.pdf",
+     "bytes": 143197,
+     "sha256": "37bd2db056913f2b",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/2027_us_inv_grd_bnd_EN.pdf",
@@ -206531,6 +206801,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -206543,6 +206814,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctbd-en.pdf",
+     "bytes": 143135,
+     "sha256": "5f52b7d2ae6d2ed4",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/2028_inv_grd_bnd_EN.pdf",
@@ -206554,7 +206834,31 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
+   ]
+  },
+  {
+   "id": "renaissance::cibc-2028-u-s-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 2028 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctuf-en.pdf",
+     "bytes": 106946,
+     "sha256": "a7147bfee3715086",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -206565,6 +206869,15 @@
    "name": "CIBC 2029 Investment Grade Bond Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctbe-en.pdf",
+     "bytes": 149502,
+     "sha256": "f3d7432759778b10",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -206577,7 +206890,31 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
+   ]
+  },
+  {
+   "id": "renaissance::cibc-2029-u-s-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 2029 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctug-en.pdf",
+     "bytes": 106856,
+     "sha256": "090335fca392c946",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -206588,6 +206925,15 @@
    "name": "CIBC 2030 Investment Grade Bond Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctbf-en.pdf",
+     "bytes": 143212,
+     "sha256": "5346f77b0930a949",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -206600,7 +206946,100 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
+   ]
+  },
+  {
+   "id": "renaissance::cibc-2030-u-s-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 2030 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctuh-en.pdf",
+     "bytes": 106069,
+     "sha256": "d15aa863fae906c7",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-2031-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 2031 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctbg-en.pdf",
+     "bytes": 106763,
+     "sha256": "521aecf1052f5617",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-2031-u-s-investment-grade-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC 2031 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctui-en.pdf",
+     "bytes": 106782,
+     "sha256": "d3f17a846a06e825",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-alternative-credit-strategy",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Alternative Credit Strategy",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cacs-en.pdf",
+     "bytes": 136474,
+     "sha256": "50376df9a6916d6c",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -206611,6 +207050,15 @@
    "name": "CIBC Canadian Equity Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ccepp-en.pdf",
+     "bytes": 184159,
+     "sha256": "9bdf6f2d1e25b14f",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -206632,6 +207080,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
    ]
@@ -206644,6 +207093,15 @@
    "name": "CIBC Canadian Fixed Income Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ccfipp-en.pdf",
+     "bytes": 224567,
+     "sha256": "eaa063990ed9b604",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -206665,8 +207123,32 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
+   ]
+  },
+  {
+   "id": "renaissance::cibc-conservative-fixed-income-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Conservative Fixed Income Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ccns-en.pdf",
+     "bytes": 202833,
+     "sha256": "273e02a1a1456b61",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -206861,6 +207343,29 @@
    ]
   },
   {
+   "id": "renaissance::cibc-core-fixed-income-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Core Fixed Income Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ccfi-en.pdf",
+     "bytes": 202492,
+     "sha256": "7a92c71c5331b8df",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::cibc-core-fixed-income-pool-class-a",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -207049,6 +207554,29 @@
    "duplicates_hidden": 0,
    "years": [
     2022
+   ]
+  },
+  {
+   "id": "renaissance::cibc-core-plus-fixed-income-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Core Plus Fixed Income Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cpls-en.pdf",
+     "bytes": 202764,
+     "sha256": "2bc0d3ab5b56fb24",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -207251,6 +207779,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cemepp-en.pdf",
+     "bytes": 273162,
+     "sha256": "132f8f34207ac72d",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/emerg_mkts_PrivP_EN.pdf",
@@ -207262,6 +207799,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -207273,6 +207811,15 @@
    "name": "CIBC Equity Income Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ceipp-en.pdf",
+     "bytes": 206431,
+     "sha256": "b9f4aec37b862908",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -207294,6 +207841,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
    ]
@@ -207307,6 +207855,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cgbpp-en.pdf",
+     "bytes": 195191,
+     "sha256": "9aeb748d67886e7a",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/gbl_bd_PrivP_EN.pdf",
@@ -207318,6 +207875,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -207329,6 +207887,15 @@
    "name": "CIBC Global Equity Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cgepp-en.pdf",
+     "bytes": 269989,
+     "sha256": "7296904608c41cb5",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -207350,6 +207917,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
    ]
@@ -207362,6 +207930,15 @@
    "name": "CIBC International Equity Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ciepp-en.pdf",
+     "bytes": 273030,
+     "sha256": "77198ba25f9725be",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -207383,6 +207960,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
    ]
@@ -207396,6 +207974,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/maars-en.pdf",
+     "bytes": 93305,
+     "sha256": "43062d1b51dc39f9",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/maars_cib_EN.pdf",
@@ -207407,7 +207994,31 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
+   ]
+  },
+  {
+   "id": "renaissance::cibc-multi-asset-global-balanced-income-private-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Multi-Asset Global Balanced Income Private Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rmi-en.pdf",
+     "bytes": 233344,
+     "sha256": "d7ed6c0a0c8852ae",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -207741,6 +208352,29 @@
    ]
   },
   {
+   "id": "renaissance::cibc-multi-asset-global-balanced-private-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Multi-Asset Global Balanced Private Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rmg-en.pdf",
+     "bytes": 231898,
+     "sha256": "9efb0c90877947dd",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::cibc-multi-asset-global-balanced-private-pool-class-f-premium",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -208068,6 +208702,29 @@
    "years": [
     2025,
     2024
+   ]
+  },
+  {
+   "id": "renaissance::cibc-multi-sector-fixed-income-private-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Multi-Sector Fixed Income Private Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rmf-en.pdf",
+     "bytes": 390719,
+     "sha256": "ebba8d70ce48e608",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -208764,6 +209421,130 @@
    ]
   },
   {
+   "id": "renaissance::cibc-private-wealth-canadian-core-equity-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Private Wealth Canadian Core Equity Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cwce-en.pdf",
+     "bytes": 97091,
+     "sha256": "842e27fc8aedf9af",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-private-wealth-canadian-core-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Private Wealth Canadian Core Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cwcc-en.pdf",
+     "bytes": 124003,
+     "sha256": "90d26e1f9a5af520",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-private-wealth-canadian-dividend-growth-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Private Wealth Canadian Dividend Growth Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cwcg-en.pdf",
+     "bytes": 123961,
+     "sha256": "2688ba4c43c799c2",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-private-wealth-north-american-yield-equity-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Private Wealth North American Yield Equity Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cwny-en.pdf",
+     "bytes": 124410,
+     "sha256": "265704f3ae0a5019",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cwne-en.pdf",
+     "bytes": 123942,
+     "sha256": "c62ce7006673470f",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "renaissance::cibc-private-wealth-u-s-core-equity-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC Private Wealth U.S. Core Equity Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cwue-en.pdf",
+     "bytes": 97113,
+     "sha256": "c163705158f76b73",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::cibc-real-assets-private-pool",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -208771,6 +209552,15 @@
    "name": "CIBC Real Assets Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rra-en.pdf",
+     "bytes": 290657,
+     "sha256": "1c8c0ee80ea4397f",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -208792,8 +209582,32 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
+   ]
+  },
+  {
+   "id": "renaissance::cibc-u-s-equity-currency-neutral-private-pool",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "CIBC U.S. Equity Currency Neutral Private Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cagjPP-en.pdf",
+     "bytes": 94390,
+     "sha256": "a01186789c3e3d22",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -208804,6 +209618,15 @@
    "name": "CIBC U.S. Equity Private Pool",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cuepp-en.pdf",
+     "bytes": 267481,
+     "sha256": "7923c61c471ff33d",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -208825,6 +209648,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
    ]
@@ -208871,6 +209695,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcaef-en.pdf",
+     "bytes": 140731,
+     "sha256": "00c3311ac061c797",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/cdn_all_cap_EN.pdf",
@@ -208900,6 +209733,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -208913,6 +209747,15 @@
    "name": "Renaissance Canadian Balanced Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcbf-en.pdf",
+     "bytes": 142591,
+     "sha256": "9064473ae985d5f5",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -208943,6 +209786,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -208956,6 +209800,15 @@
    "name": "Renaissance Canadian Bond Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcbof-en.pdf",
+     "bytes": 190411,
+     "sha256": "e34b22f5cee800f6",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -208986,9 +209839,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-canadian-core-value-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Canadian Core Value Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rccvf-en.pdf",
+     "bytes": 138199,
+     "sha256": "26a2c66038b5f816",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -209129,6 +210006,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcdf-en.pdf",
+     "bytes": 164799,
+     "sha256": "4dd3c31178a646de",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/cdn_div_EN.pdf",
@@ -209158,6 +210044,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209218,6 +210105,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcgf-en.pdf",
+     "bytes": 140691,
+     "sha256": "19238c94f60b8fd7",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/cdn_grwth_EN.pdf",
@@ -209247,6 +210143,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209260,6 +210157,15 @@
    "name": "Renaissance Canadian Monthly Income Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcmif-en.pdf",
+     "bytes": 164905,
+     "sha256": "7355a0717b3e8979",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -209290,6 +210196,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209303,6 +210210,15 @@
    "name": "Renaissance Canadian Small-Cap Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcsf-en.pdf",
+     "bytes": 141451,
+     "sha256": "a521ae6d2ca56a30",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -209333,6 +210249,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209370,6 +210287,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcpf-en.pdf",
+     "bytes": 132749,
+     "sha256": "f58bdc55eab08827",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/china_plus_EN.pdf",
@@ -209399,6 +210325,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209412,6 +210339,15 @@
    "name": "Renaissance Corporate Bond Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rcobf-en.pdf",
+     "bytes": 190596,
+     "sha256": "404bb2c408b7c6f9",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -209442,6 +210378,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209456,6 +210393,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rdif-en.pdf",
+     "bytes": 164991,
+     "sha256": "49c817179b6ab275",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2022-06-30",
      "tax_year": 2022,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2022/div_inc_EN.pdf",
@@ -209467,6 +210413,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2022
    ]
   },
@@ -209478,6 +210425,15 @@
    "name": "Renaissance Emerging Markets Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/remf-en.pdf",
+     "bytes": 140725,
+     "sha256": "883e8bd8de629b7e",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -209508,6 +210464,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209545,6 +210502,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rfyf-en.pdf",
+     "bytes": 252470,
+     "sha256": "e8583bf4556bb570",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/flex_yield_EN.pdf",
@@ -209574,6 +210540,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209587,6 +210554,15 @@
    "name": "Renaissance Floating Rate Income Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rfrif-en.pdf",
+     "bytes": 239011,
+     "sha256": "881545033819894e",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -209617,9 +210593,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-global-bond-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Global Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rgbf-en.pdf",
+     "bytes": 134182,
+     "sha256": "23362e0f95f73df9",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -209723,6 +210723,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rgff-en.pdf",
+     "bytes": 132736,
+     "sha256": "be70ffb3d2612b2c",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2024-06-30",
      "tax_year": 2024,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2024/gbl_foc_EN.pdf",
@@ -209743,8 +210752,32 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-global-growth-currency-neutral-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Global Growth Currency Neutral Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cgg-en.pdf",
+     "bytes": 141575,
+     "sha256": "640282f892245b83",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -209885,6 +210918,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rggf-en.pdf",
+     "bytes": 138043,
+     "sha256": "6dfde8c287d9bc51",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/gbl_grwth_EN.pdf",
@@ -209914,6 +210956,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -209927,6 +210970,15 @@
    "name": "Renaissance Global Health Care Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rghcf-en.pdf",
+     "bytes": 140730,
+     "sha256": "ca82eae74d86bdee",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -209957,9 +211009,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-global-infrastructure-currency-neutral-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Global Infrastructure Currency Neutral Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/crgi-en.pdf",
+     "bytes": 153361,
+     "sha256": "717bbbed5d9a820f",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -210100,6 +211176,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rgi-en.pdf",
+     "bytes": 146970,
+     "sha256": "f4d97dd1269ca22f",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/glbl_infra_EN.pdf",
@@ -210129,6 +211214,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -210142,6 +211228,15 @@
    "name": "Renaissance Global Markets Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tgm-en.pdf",
+     "bytes": 140797,
+     "sha256": "b3ed47c564560b8a",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -210172,9 +211267,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-global-real-estate-currency-neutral-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Global Real Estate Currency Neutral Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/crgr-en.pdf",
+     "bytes": 153252,
+     "sha256": "26efa2c842e9d418",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -210315,6 +211434,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rgre-en.pdf",
+     "bytes": 146339,
+     "sha256": "835f4a4fce6ac26d",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/glbl_real_est_EN.pdf",
@@ -210344,6 +211472,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -210358,6 +211487,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tgst-en.pdf",
+     "bytes": 132832,
+     "sha256": "f2a7255f8daa41d7",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/glbl_sci_tech_EN.pdf",
@@ -210369,6 +211507,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
    ]
   },
@@ -210380,6 +211519,15 @@
    "name": "Renaissance Global Small-Cap Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tgsc-en.pdf",
+     "bytes": 135482,
+     "sha256": "f44c5553d48e043f",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -210410,6 +211558,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -210447,6 +211596,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tmhi-en.pdf",
+     "bytes": 164911,
+     "sha256": "aae7a07bf3d8c194",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/mil_hi_inc_EN.pdf",
@@ -210476,6 +211634,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -210489,6 +211648,15 @@
    "name": "Renaissance High-Yield Bond Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/chy-en.pdf",
+     "bytes": 177690,
+     "sha256": "a888c05b2d3fa4fb",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -210519,6 +211687,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -210533,6 +211702,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/inx-en.pdf",
+     "bytes": 140755,
+     "sha256": "6c929bcf18d1a146",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/int_div_EN.pdf",
@@ -210544,7 +211722,31 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-international-equity-currency-neutral-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance International Equity Currency Neutral Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ctie-en.pdf",
+     "bytes": 144170,
+     "sha256": "327434eec2eccd14",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -210685,6 +211887,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tieq-en.pdf",
+     "bytes": 138131,
+     "sha256": "edd27e812fef0b39",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/int_eq_EN.pdf",
@@ -210714,6 +211925,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -210740,6 +211952,29 @@
    "duplicates_hidden": 0,
    "years": [
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-money-market-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Money Market Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tmm-en.pdf",
+     "bytes": 177708,
+     "sha256": "5ca992edaaeaf54d",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -211223,6 +212458,29 @@
    "duplicates_hidden": 0,
    "years": [
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-optimal-conservative-income-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Optimal Conservative Income Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/roci-en.pdf",
+     "bytes": 297144,
+     "sha256": "41948202b3ca622d",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -211774,6 +213032,29 @@
    ]
   },
   {
+   "id": "renaissance::renaissance-optimal-global-equity-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Optimal Global Equity Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tgmm-en.pdf",
+     "bytes": 300300,
+     "sha256": "b5ceb69d6d7ccd27",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::renaissance-optimal-global-equity-portfolio-class-a",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -212115,6 +213396,29 @@
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-optimal-growth-income-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Optimal Growth & Income Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rogi-en.pdf",
+     "bytes": 427494,
+     "sha256": "cc2a12f3424c7bc0",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -212700,6 +214004,29 @@
    ]
   },
   {
+   "id": "renaissance::renaissance-optimal-income-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Optimal Income Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/roi-en.pdf",
+     "bytes": 412575,
+     "sha256": "b360e2f8a266edc0",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::renaissance-optimal-income-portfolio-class-a",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -213216,6 +214543,29 @@
    ]
   },
   {
+   "id": "renaissance::renaissance-optimal-inflation-opportunities-portfolio",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance Optimal Inflation Opportunities Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rip-en.pdf",
+     "bytes": 156562,
+     "sha256": "a7e80685d625e003",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "renaissance::renaissance-optimal-inflation-opportunities-portfolio-class-a",
    "family": "renaissance",
    "family_name": "Renaissance Investments (CIBC)",
@@ -213419,6 +214769,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/tif-en.pdf",
+     "bytes": 190496,
+     "sha256": "bafe45f5fb53bb1f",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/shrt_trm_inc_EN.pdf",
@@ -213448,6 +214807,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -213461,6 +214821,15 @@
    "name": "Renaissance U.S. Dollar Corporate Bond Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/rucb-en.pdf",
+     "bytes": 190489,
+     "sha256": "fa48bf561f37e3e4",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -213491,9 +214860,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-u-s-dollar-diversified-income-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance U.S. Dollar Diversified Income Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ruci-en.pdf",
+     "bytes": 193174,
+     "sha256": "ee8e6ea15bde226b",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -213700,6 +215093,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/amx-en.pdf",
+     "bytes": 138159,
+     "sha256": "6fc4adc96af6732f",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/us_eq_EN.pdf",
@@ -213729,9 +215131,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-u-s-equity-growth-currency-neutral-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance U.S. Equity Growth Currency Neutral Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/cagj-en.pdf",
+     "bytes": 141708,
+     "sha256": "233862f55d3ee9a5",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -213872,6 +215298,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/agj-en.pdf",
+     "bytes": 138115,
+     "sha256": "ae9ef8f436a83983",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/us_eq_grwth_EN.pdf",
@@ -213901,6 +215336,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -213914,6 +215350,15 @@
    "name": "Renaissance U.S. Equity Income Fund",
    "tickers": [],
    "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/ruei-en.pdf",
+     "bytes": 269358,
+     "sha256": "ab1aecba5951723d",
+     "confidence": 14,
+     "fmt": "pdf"
+    },
     {
      "period_end": "2025-06-30",
      "tax_year": 2025,
@@ -213944,6 +215389,7 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
@@ -213981,6 +215427,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/bv-en.pdf",
+     "bytes": 138095,
+     "sha256": "8fc2a64444b477d9",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2025/us_eq_val_EN.pdf",
@@ -214010,9 +215465,33 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024,
     2022
+   ]
+  },
+  {
+   "id": "renaissance::renaissance-u-s-money-market-fund",
+   "family": "renaissance",
+   "family_name": "Renaissance Investments (CIBC)",
+   "country": "CA",
+   "name": "Renaissance U.S. Money Market Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.renaissanceinvestments.ca/sites/default/files/downloads/statutory/renaissance/pfic/2026/mmu-en.pdf",
+     "bytes": 164704,
+     "sha256": "cda6520d765781c1",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -227951,15 +229430,15 @@
    "name": "Mackenzie Investments",
    "mode": "static",
    "hub": "https://www.mackenzieinvestments.com/en/legal-and-privacy/passive-foreign-investment-company-statements",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 209,
    "candidates": 209,
    "message": "hub needed browser",
    "derived_names": 0,
-   "from_cache": 195,
-   "requests": 14,
-   "unchanged": 13,
+   "from_cache": 194,
+   "requests": 15,
+   "unchanged": 14,
    "seconds": 19
   },
   {
@@ -227967,69 +229446,73 @@
    "name": "TD Asset Management",
    "mode": "static",
    "hub": "https://www.td.com/ca/en/asset-management/resources/pfic-reporting",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 417,
    "candidates": 417,
    "message": "",
    "derived_names": 0,
-   "from_cache": 390,
-   "requests": 27,
-   "unchanged": 26,
-   "seconds": 10
+   "from_cache": 395,
+   "requests": 22,
+   "unchanged": 21,
+   "seconds": 8
   },
   {
    "id": "vanguard-ca",
    "name": "Vanguard Investments Canada",
    "mode": "static",
    "hub": "https://www.vanguard.ca/en/tools-and-resources/tax-centre",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 182,
    "candidates": 188,
    "message": "",
    "derived_names": 0,
    "skipped_old": 148,
-   "from_cache": 173,
-   "requests": 15,
-   "unchanged": 9,
-   "seconds": 6
+   "from_cache": 179,
+   "requests": 9,
+   "unchanged": 2,
+   "seconds": 5
   },
   {
    "id": "russell-ca",
    "name": "Russell Investments Canada",
    "mode": "static",
    "hub": "https://russellinvestments.com/content/ri/ca/en/legal/pfic.html",
-   "checked": "2026-12-15",
-   "status": "down",
-   "statements": 0,
-   "candidates": 0,
-   "message": "hub unreachable by plain HTTP, curl or browser",
-   "seconds": 10
+   "checked": "2026-12-16",
+   "status": "ok",
+   "statements": 242,
+   "candidates": 242,
+   "message": "",
+   "derived_names": 0,
+   "from_cache": 225,
+   "requests": 17,
+   "unchanged": 16,
+   "seconds": 7
   },
   {
    "id": "ci-gam",
    "name": "CI Global Asset Management",
    "mode": "static",
    "hub": "https://funds.cifinancial.com/en/funds/pfic-documents",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 12595,
    "candidates": 12649,
-   "message": "hub needed browser",
+   "message": "",
    "derived_names": 0,
-   "delisted": 12604,
-   "from_cache": 12054,
-   "requests": 595,
+   "skipped_old": 136,
+   "from_cache": 12080,
+   "requests": 569,
    "unchanged": 0,
-   "seconds": 216
+   "seconds": 196
   },
   {
    "id": "mawer",
    "name": "Mawer Investment Management",
    "mode": "static",
    "hub": "https://www.mawer.com/documents",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 67,
    "candidates": 81,
@@ -228037,17 +229520,17 @@
    "derived_names": 0,
    "delisted": 14,
    "from_cache": 71,
-   "requests": 10,
-   "unchanged": 3,
-   "archived": 13,
-   "seconds": 6
+   "requests": 11,
+   "unchanged": 1,
+   "archived": 14,
+   "seconds": 3
   },
   {
    "id": "cibc",
    "name": "CIBC Asset Management",
    "mode": "static",
    "hub": "https://www.cibc.com/en/personal-banking/investments/mutual-funds/reporting-and-governance/etf-pfic-annual-statement.html",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 37,
    "candidates": 20,
@@ -228064,52 +229547,52 @@
    "name": "BlackRock / iShares Canada",
    "mode": "static",
    "hub": "https://www.blackrock.com/ca/investors/en/resources/tax-information-centre",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 288,
    "candidates": 864,
    "message": "",
    "derived_names": 72,
-   "from_cache": 817,
-   "requests": 47,
-   "unchanged": 11,
-   "seconds": 17
+   "from_cache": 814,
+   "requests": 50,
+   "unchanged": 14,
+   "seconds": 34
   },
   {
    "id": "capitalgroup-ca",
    "name": "Capital Group Canada",
    "mode": "static",
    "hub": "https://www.capitalgroup.com/advisor/ca/en/service/tax-centre.html",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 16,
    "candidates": 16,
    "message": "links only - the documents are not fetched: capitalgroup.com/robots.txt disallows /content, where every document is kept",
-   "seconds": 0
+   "seconds": 1
   },
   {
    "id": "fidelity-ca",
    "name": "Fidelity Investments Canada",
    "mode": "static",
    "hub": "https://www.fidelity.ca/en/pfic_etf_statements/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 213,
    "candidates": 213,
    "message": "",
    "derived_names": 0,
    "skipped_old": 36,
-   "from_cache": 204,
-   "requests": 9,
-   "unchanged": 3,
-   "seconds": 4
+   "from_cache": 200,
+   "requests": 13,
+   "unchanged": 5,
+   "seconds": 5
   },
   {
    "id": "ia-clarington",
    "name": "iA Clarington Investments",
    "mode": "static",
    "hub": "https://iaclarington.com/applicationsandforms/pficstatements",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 80,
    "candidates": 80,
@@ -228121,23 +229604,24 @@
    "name": "Renaissance Investments (CIBC)",
    "mode": "static",
    "hub": "https://www.renaissanceinvestments.ca/reporting-governance/pfic",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
-   "statements": 473,
-   "candidates": 473,
+   "statements": 565,
+   "candidates": 565,
    "message": "",
    "derived_names": 0,
-   "from_cache": 457,
-   "requests": 16,
-   "unchanged": 15,
-   "seconds": 6
+   "delisted": 5,
+   "from_cache": 448,
+   "requests": 117,
+   "unchanged": 24,
+   "seconds": 40
   },
   {
    "id": "hamilton-etfs",
    "name": "Hamilton ETFs",
    "mode": "browser",
    "hub": "https://hamiltonetfs.com/tax-information/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 58,
    "candidates": 3,
@@ -228149,23 +229633,23 @@
    "name": "RBC Global Asset Management / PH&N",
    "mode": "browser",
    "hub": "https://www.rbcgam.com/en/ca/products/pfic-reporting",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 921,
    "candidates": 921,
    "message": "",
    "derived_names": 0,
-   "from_cache": 873,
-   "requests": 48,
-   "unchanged": 47,
-   "seconds": 39
+   "from_cache": 875,
+   "requests": 46,
+   "unchanged": 45,
+   "seconds": 38
   },
   {
    "id": "bmo-gam",
    "name": "BMO Global Asset Management",
    "mode": "static",
    "hub": "https://bmogam.com/ca-en/resources/legal-and-regulatory-documents/pfic/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 217,
    "candidates": 217,
@@ -228182,59 +229666,58 @@
    "name": "Manulife Investment Management",
    "mode": "browser",
    "hub": "https://www.manulifeim.com/retail/ca/en/regulatory/passive-foreign-investment-company-pfic",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 104,
    "candidates": 61,
-   "message": "hub needed curl",
+   "message": "",
    "derived_names": 0,
    "from_cache": 53,
-   "pdf_transport": "curl",
    "requests": 8,
-   "unchanged": 0,
+   "unchanged": 7,
    "archived": 43,
-   "seconds": 81
+   "seconds": 49
   },
   {
    "id": "globalx-ca",
    "name": "Global X Investments Canada (formerly Horizons)",
    "mode": "browser",
    "hub": "https://www.globalx.ca/pfic",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 2,
    "candidates": 2,
    "message": "",
    "derived_names": 0,
    "delisted": 1,
-   "from_cache": 2,
-   "requests": 0,
+   "from_cache": 1,
+   "requests": 1,
    "unchanged": 0,
-   "seconds": 14
+   "seconds": 16
   },
   {
    "id": "purpose",
    "name": "Purpose Investments",
    "mode": "static",
    "hub": "https://www.purposeinvest.com/funds",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 81,
    "candidates": 81,
    "message": "hub needed browser",
    "derived_names": 0,
    "delisted": 2,
-   "from_cache": 77,
-   "requests": 4,
-   "unchanged": 3,
-   "seconds": 1435
+   "from_cache": 70,
+   "requests": 11,
+   "unchanged": 10,
+   "seconds": 1432
   },
   {
    "id": "sunlife-gi",
    "name": "Sun Life Global Investments",
    "mode": "static",
    "hub": "https://www.sunlifeglobalinvestments.com/en/resources/regulatory-documents/#regulatorydocuments-id-4",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "request",
    "statements": 0,
    "candidates": 0,
@@ -228246,7 +229729,7 @@
    "name": "PIMCO Canada",
    "mode": "browser",
    "hub": "https://www.pimco.com/ca/en/resources/tax-center",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "manual",
    "statements": 0,
    "candidates": 0,
@@ -228258,7 +229741,7 @@
    "name": "Dimensional Fund Advisors Canada",
    "mode": "static",
    "hub": "https://www.dimensional.com/ca-en/document-center",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "empty",
    "statements": 19,
    "candidates": 19,
@@ -228266,10 +229749,10 @@
    "detail": "document API answered with 253448 bytes but no statement links",
    "derived_names": 0,
    "delisted": 19,
-   "from_cache": 18,
-   "requests": 1,
+   "from_cache": 19,
+   "requests": 0,
    "unchanged": 0,
-   "seconds": 5,
+   "seconds": 4,
    "known_issue": "some nights lists nothing when read from GitHub's US servers; statements already collected are kept"
   },
   {
@@ -228277,7 +229760,7 @@
    "name": "Evolve ETFs",
    "mode": "static",
    "hub": "https://evolveetfs.com/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 6,
    "candidates": 6,
@@ -228286,14 +229769,14 @@
    "from_cache": 5,
    "requests": 1,
    "unchanged": 0,
-   "seconds": 36
+   "seconds": 50
   },
   {
    "id": "bridgehouse",
    "name": "Bridgehouse Asset Managers (incl. GQG Partners funds)",
    "mode": "static",
    "hub": "https://www.bridgehousecanada.com/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228305,16 +229788,16 @@
    "name": "Dynamic Funds (1832 Asset Management)",
    "mode": "static",
    "hub": "https://dynamic.ca/en/regulatory/statutory-documents-applications-and-forms/pfic-irs.html",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 379,
    "candidates": 383,
    "message": "",
    "derived_names": 0,
    "delisted": 378,
-   "from_cache": 370,
-   "requests": 13,
-   "unchanged": 12,
+   "from_cache": 373,
+   "requests": 10,
+   "unchanged": 9,
    "seconds": 5
   },
   {
@@ -228322,7 +229805,7 @@
    "name": "Franklin Templeton Canada",
    "mode": "static",
    "hub": "https://www.franklintempleton.ca/en-ca/resources/forms/pfic-annual-information-statements",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 67,
    "candidates": 67,
@@ -228334,16 +229817,16 @@
    "name": "NEI Investments (Aviso)",
    "mode": "static",
    "hub": "https://www.neiinvestments.com/investment-products/fund-resources/fund-financials.html",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 123,
    "candidates": 41,
    "message": "",
    "derived_names": 0,
    "skipped_old": 4,
-   "from_cache": 36,
-   "requests": 5,
-   "unchanged": 0,
+   "from_cache": 37,
+   "requests": 4,
+   "unchanged": 2,
    "archived": 82,
    "seconds": 2
   },
@@ -228352,31 +229835,31 @@
    "name": "Starlight Capital",
    "mode": "static",
    "hub": "https://starlightcapital.com/en/prices/documents?category=Tax+Information",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 27,
    "candidates": 27,
    "message": "",
    "derived_names": 0,
-   "from_cache": 25,
-   "requests": 2,
+   "from_cache": 27,
+   "requests": 0,
    "unchanged": 0,
-   "seconds": 4
+   "seconds": 2
   },
   {
    "id": "ninepoint",
    "name": "Ninepoint Partners",
    "mode": "static",
    "hub": "https://www.ninepoint.com/pfic-annual-information-statements/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 25,
    "candidates": 25,
    "message": "",
    "derived_names": 0,
-   "from_cache": 24,
-   "requests": 1,
-   "unchanged": 0,
+   "from_cache": 22,
+   "requests": 3,
+   "unchanged": 2,
    "seconds": 1
   },
   {
@@ -228384,41 +229867,41 @@
    "name": "National Bank Investments",
    "mode": "static",
    "hub": "https://www.nbinvestments.ca/regulatory-documents/pfic-statements.html",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 475,
    "candidates": 475,
    "message": "",
    "derived_names": 0,
-   "from_cache": 456,
-   "requests": 19,
+   "from_cache": 448,
+   "requests": 27,
    "unchanged": 0,
-   "seconds": 8
+   "seconds": 11
   },
   {
    "id": "sprott",
    "name": "Sprott",
    "mode": "static",
    "hub": "https://sprott.com/investment-strategies/exchange-listed-products/physical-bullion-funds/tax-guide/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 33,
    "candidates": 33,
    "message": "",
    "derived_names": 0,
    "detail": "the Internet Archive's list of earlier statements could not be read tonight; it will be asked again",
-   "from_cache": 28,
-   "requests": 5,
-   "unchanged": 4,
+   "from_cache": 31,
+   "requests": 2,
+   "unchanged": 1,
    "archived": 5,
-   "seconds": 47
+   "seconds": 46
   },
   {
    "id": "lysander",
    "name": "Lysander Funds",
    "mode": "static",
    "hub": "https://www.lysanderfunds.com/passive-foreign-investment-company-pfic/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 5,
    "candidates": 5,
@@ -228430,55 +229913,55 @@
    "name": "Desjardins Funds",
    "mode": "static",
    "hub": "https://www.fondsdesjardins.com/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 3,
    "candidates": 6,
    "message": "",
    "derived_names": 0,
-   "from_cache": 5,
-   "requests": 1,
+   "from_cache": 6,
+   "requests": 0,
    "unchanged": 0,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "guardian",
    "name": "Guardian Capital",
    "mode": "static",
    "hub": "https://www.guardiancapital.com/investmentsolutions/reg-documents/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 5,
    "candidates": 5,
    "message": "",
    "derived_names": 0,
-   "from_cache": 5,
-   "requests": 0,
+   "from_cache": 4,
+   "requests": 1,
    "unchanged": 0,
-   "seconds": 3
+   "seconds": 5
   },
   {
    "id": "harvest",
    "name": "Harvest ETFs",
    "mode": "static",
    "hub": "https://harvestportfolios.com/products/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "ok",
    "statements": 116,
    "candidates": 215,
    "message": "",
    "derived_names": 0,
-   "from_cache": 210,
-   "requests": 5,
-   "unchanged": 2,
-   "seconds": 87
+   "from_cache": 205,
+   "requests": 10,
+   "unchanged": 9,
+   "seconds": 101
   },
   {
    "id": "agf",
    "name": "AGF Investments",
    "mode": "static",
    "hub": "https://www.agf.com/ca/en/resources/tax-information/index.jsp",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228490,7 +229973,7 @@
    "name": "Invesco Canada",
    "mode": "static",
    "hub": "https://www.invesco.com/ca/en/insights/all-about-PFIC-rules.html",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228502,7 +229985,7 @@
    "name": "Scotia Global Asset Management (ScotiaFunds, Scotia ETFs)",
    "mode": "static",
    "hub": "https://www.scotiafunds.com/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228514,7 +229997,7 @@
    "name": "Fiera Capital",
    "mode": "static",
    "hub": "https://www.fieracapital.com/en/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228526,7 +230009,7 @@
    "name": "Beutel Goodman",
    "mode": "static",
    "hub": "https://www.beutelgoodman.com/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228538,7 +230021,7 @@
    "name": "Picton Mahoney Asset Management",
    "mode": "static",
    "hub": "https://www.pictonmahoney.com/",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -228550,7 +230033,7 @@
    "name": "FERIQUE Fund Management",
    "mode": "static",
    "hub": "https://www.ferique.com/en",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "none",
    "statements": 0,
    "candidates": 0,
