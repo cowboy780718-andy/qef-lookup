@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:34:33+00:00",
+ "generated": "2026-12-16T18:50:56+00:00",
  "stats": {
   "families": 41,
   "families_ok": 30,
@@ -183882,11 +183882,12 @@
     {
      "period_end": "2022-04-30",
      "tax_year": 2022,
-     "url": "https://www.mawer.com/assets/Documents/MMGA-Mawer-Canadian-Bond-Fund-PFIC-Reporting-2022.pdf",
+     "url": "https://web.archive.org/web/20221127030318/https://www.mawer.com/assets/Documents/MMGA-Mawer-Canadian-Bond-Fund-PFIC-Reporting-2022.pdf",
      "bytes": 75622,
      "sha256": "e9fe064750f5c267",
      "confidence": 10,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2022-11-27"
     }
    ],
    "duplicates_hidden": 1,
@@ -183986,11 +183987,12 @@
     {
      "period_end": "2022-04-30",
      "tax_year": 2022,
-     "url": "https://www.mawer.com/assets/Documents/MM7Z-Mawer-EAFE-Large-Cap-Fund-PFIC-Reporting-2022.pdf",
+     "url": "https://web.archive.org/web/20221127022948/https://www.mawer.com/assets/Documents/MM7Z-Mawer-EAFE-Large-Cap-Fund-PFIC-Reporting-2022.pdf",
      "bytes": 74547,
      "sha256": "7827fecb445509b4",
      "confidence": 10,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2022-11-27"
     }
    ],
    "duplicates_hidden": 1,
@@ -184225,11 +184227,12 @@
     {
      "period_end": "2022-04-30",
      "tax_year": 2022,
-     "url": "https://www.mawer.com/assets/Documents/MMGN-Mawer-Global-Small-Cap-Fund-PFIC-Reporting-2022.pdf",
+     "url": "https://web.archive.org/web/20221127012129/https://www.mawer.com/assets/Documents/MMGN-Mawer-Global-Small-Cap-Fund-PFIC-Reporting-2022.pdf",
      "bytes": 74420,
      "sha256": "7e74e083ec21e3a2",
      "confidence": 10,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2022-11-27"
     }
    ],
    "duplicates_hidden": 1,
@@ -184259,11 +184262,12 @@
     {
      "period_end": "2023-12-31",
      "tax_year": 2023,
-     "url": "https://www.mawer.com/assets/Documents/MMGL-Mawer-International-Equity-Fund-PFIC-Reporting-Dec-31-2023.pdf",
+     "url": "https://web.archive.org/web/20240420035839/https://www.mawer.com/assets/Documents/MMGL-Mawer-International-Equity-Fund-PFIC-Reporting-Dec-31-2023.pdf",
      "bytes": 75434,
      "sha256": "90cb6776302e1745",
      "confidence": 11,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2024-04-20"
     },
     {
      "period_end": "2022-12-31",
@@ -229488,7 +229492,7 @@
    "from_cache": 225,
    "requests": 17,
    "unchanged": 16,
-   "seconds": 7
+   "seconds": 6
   },
   {
    "id": "ci-gam",
@@ -229499,13 +229503,13 @@
    "status": "ok",
    "statements": 12595,
    "candidates": 12649,
-   "message": "",
+   "message": "hub needed browser",
    "derived_names": 0,
-   "skipped_old": 136,
+   "delisted": 12604,
    "from_cache": 12080,
    "requests": 569,
    "unchanged": 0,
-   "seconds": 196
+   "seconds": 212
   },
   {
    "id": "mawer",
@@ -229519,11 +229523,11 @@
    "message": "",
    "derived_names": 0,
    "delisted": 14,
-   "from_cache": 71,
-   "requests": 11,
+   "from_cache": 72,
+   "requests": 13,
    "unchanged": 1,
-   "archived": 14,
-   "seconds": 3
+   "archived": 18,
+   "seconds": 4
   },
   {
    "id": "cibc",
@@ -229556,7 +229560,7 @@
    "from_cache": 814,
    "requests": 50,
    "unchanged": 14,
-   "seconds": 34
+   "seconds": 18
   },
   {
    "id": "capitalgroup-ca",
@@ -229584,7 +229588,7 @@
    "skipped_old": 36,
    "from_cache": 200,
    "requests": 13,
-   "unchanged": 5,
+   "unchanged": 12,
    "seconds": 5
   },
   {
@@ -229611,10 +229615,10 @@
    "message": "",
    "derived_names": 0,
    "delisted": 5,
-   "from_cache": 448,
-   "requests": 117,
-   "unchanged": 24,
-   "seconds": 40
+   "from_cache": 528,
+   "requests": 37,
+   "unchanged": 36,
+   "seconds": 13
   },
   {
    "id": "hamilton-etfs",
@@ -229626,7 +229630,7 @@
    "statements": 58,
    "candidates": 3,
    "message": "",
-   "seconds": 13
+   "seconds": 15
   },
   {
    "id": "rbc-gam",
@@ -229642,7 +229646,7 @@
    "from_cache": 875,
    "requests": 46,
    "unchanged": 45,
-   "seconds": 38
+   "seconds": 35
   },
   {
    "id": "bmo-gam",
@@ -229659,7 +229663,7 @@
    "from_cache": 196,
    "requests": 21,
    "unchanged": 0,
-   "seconds": 69
+   "seconds": 68
   },
   {
    "id": "manulife-im",
@@ -229670,13 +229674,14 @@
    "status": "ok",
    "statements": 104,
    "candidates": 61,
-   "message": "",
+   "message": "hub needed curl",
    "derived_names": 0,
    "from_cache": 53,
+   "pdf_transport": "curl",
    "requests": 8,
-   "unchanged": 7,
+   "unchanged": 0,
    "archived": 43,
-   "seconds": 49
+   "seconds": 86
   },
   {
    "id": "globalx-ca",
@@ -229693,7 +229698,7 @@
    "from_cache": 1,
    "requests": 1,
    "unchanged": 0,
-   "seconds": 16
+   "seconds": 17
   },
   {
    "id": "purpose",
@@ -229710,7 +229715,7 @@
    "from_cache": 70,
    "requests": 11,
    "unchanged": 10,
-   "seconds": 1432
+   "seconds": 1437
   },
   {
    "id": "sunlife-gi",
@@ -229752,7 +229757,7 @@
    "from_cache": 19,
    "requests": 0,
    "unchanged": 0,
-   "seconds": 4,
+   "seconds": 1,
    "known_issue": "some nights lists nothing when read from GitHub's US servers; statements already collected are kept"
   },
   {
@@ -229769,7 +229774,7 @@
    "from_cache": 5,
    "requests": 1,
    "unchanged": 0,
-   "seconds": 50
+   "seconds": 65
   },
   {
    "id": "bridgehouse",
@@ -229826,7 +229831,7 @@
    "skipped_old": 4,
    "from_cache": 37,
    "requests": 4,
-   "unchanged": 2,
+   "unchanged": 3,
    "archived": 82,
    "seconds": 2
   },
@@ -229860,7 +229865,7 @@
    "from_cache": 22,
    "requests": 3,
    "unchanged": 2,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "nbi",
@@ -229875,8 +229880,8 @@
    "derived_names": 0,
    "from_cache": 448,
    "requests": 27,
-   "unchanged": 0,
-   "seconds": 11
+   "unchanged": 20,
+   "seconds": 10
   },
   {
    "id": "sprott",
@@ -229894,7 +229899,7 @@
    "requests": 2,
    "unchanged": 1,
    "archived": 5,
-   "seconds": 46
+   "seconds": 6
   },
   {
    "id": "lysander",
@@ -229938,7 +229943,7 @@
    "from_cache": 4,
    "requests": 1,
    "unchanged": 0,
-   "seconds": 5
+   "seconds": 4
   },
   {
    "id": "harvest",
@@ -229954,7 +229959,7 @@
    "from_cache": 205,
    "requests": 10,
    "unchanged": 9,
-   "seconds": 101
+   "seconds": 62
   },
   {
    "id": "agf",
