@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-29T16:49:10+00:00",
+ "generated": "2026-12-30T15:49:45+00:00",
  "stats": {
   "families": 41,
-  "families_ok": 30,
-  "funds": 4898,
-  "statements": 16116,
+  "families_ok": 29,
+  "funds": 4942,
+  "statements": 16161,
   "years": [
    2026,
    2025,
@@ -138,8 +138,8 @@
    "caveat": "CIBC posts statements for its ETFs only, one per ETF at a fixed address that it replaces each year. Earlier years shown here are archived copies, where one exists; otherwise ask CIBC.",
    "covers": null,
    "links_only": false,
-   "statement_count": 37,
-   "fund_count": 22
+   "statement_count": 82,
+   "fund_count": 66
   },
   {
    "id": "blackrock-ishares-ca",
@@ -157424,6 +157424,489 @@
    ]
   },
   {
+   "id": "cibc::avantis-cibc-all-equity-asset-allocation-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC All-Equity Asset Allocation ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cage-en.pdf",
+     "bytes": 97651,
+     "sha256": "c25f667366c46930",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-canadian-equity-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC Canadian Equity ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cace-en.pdf",
+     "bytes": 93561,
+     "sha256": "45b264110bc96148",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-emerging-markets-equity-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC Emerging Markets Equity ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-caem-en.pdf",
+     "bytes": 93696,
+     "sha256": "943a2fd1656eac8b",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-global-small-cap-value-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC Global Small Cap Value ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-casv-en.pdf",
+     "bytes": 93624,
+     "sha256": "07ab8c88541ad82e",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-international-equity-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC International Equity ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cade-en.pdf",
+     "bytes": 93615,
+     "sha256": "98f1d11f5743afd3",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-u-s-all-cap-equity-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC U.S. All-Cap Equity ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-caus-en.pdf",
+     "bytes": 93672,
+     "sha256": "245daa4ede611050",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-u-s-large-cap-value-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC U.S. Large Cap Value ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-calv-en.pdf",
+     "bytes": 93620,
+     "sha256": "014a8acd241243ae",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::avantis-cibc-u-s-small-cap-value-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Avantis CIBC U.S. Small Cap Value ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cauv-en.pdf",
+     "bytes": 93632,
+     "sha256": "49569d8874b41dae",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-1-5-year-laddered-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 1-5 Year Laddered Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-clbf-en.pdf",
+     "bytes": 127165,
+     "sha256": "0d20ec54c048e49f",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-1-5-year-u-s-laddered-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 1-5 Year U.S. Laddered Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-culbf-en.pdf",
+     "bytes": 116976,
+     "sha256": "a28694d07994032c",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2026-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2026 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctbb-en.pdf",
+     "bytes": 149621,
+     "sha256": "d9fb66796a60a72a",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2026-u-s-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2026 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctud-en.pdf",
+     "bytes": 149666,
+     "sha256": "be95d370728bae4f",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2027-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2027 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctvc-en.pdf",
+     "bytes": 149480,
+     "sha256": "bc9b5626d011bf57",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2027-u-s-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2027 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctue-en.pdf",
+     "bytes": 143197,
+     "sha256": "37bd2db056913f2b",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2028-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2028 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctbd-en.pdf",
+     "bytes": 143135,
+     "sha256": "5f52b7d2ae6d2ed4",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2028-u-s-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2028 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctuf-en.pdf",
+     "bytes": 106946,
+     "sha256": "a7147bfee3715086",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2029-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2029 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctbe-en.pdf",
+     "bytes": 149502,
+     "sha256": "f3d7432759778b10",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2030-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2030 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctbf-en.pdf",
+     "bytes": 143212,
+     "sha256": "5346f77b0930a949",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2030-u-s-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2030 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctuh-en.pdf",
+     "bytes": 106069,
+     "sha256": "d15aa863fae906c7",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2031-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2031 Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctbg-en.pdf",
+     "bytes": 106763,
+     "sha256": "521aecf1052f5617",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-2031-u-s-investment-grade-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC 2031 U.S. Investment Grade Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ctui-en.pdf",
+     "bytes": 106782,
+     "sha256": "d3f17a846a06e825",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "cibc::cibc-active-investment-grade-corporate-bond-etf",
    "family": "cibc",
    "family_name": "CIBC Asset Management",
@@ -157466,6 +157949,15 @@
    "tickers": [],
    "statements": [
     {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cfrn-en.pdf",
+     "bytes": 102172,
+     "sha256": "722c5997fc3705b4",
+     "confidence": 15,
+     "fmt": "pdf"
+    },
+    {
      "period_end": "2025-06-30",
      "tax_year": 2025,
      "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cafr-en.pdf",
@@ -157487,8 +157979,101 @@
    ],
    "duplicates_hidden": 0,
    "years": [
+    2026,
     2025,
     2024
+   ]
+  },
+  {
+   "id": "cibc::cibc-balanced-etf-portfolio",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Balanced ETF Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cbep-en.pdf",
+     "bytes": 138335,
+     "sha256": "8f7e38fa9aa53343",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-balanced-growth-etf-portfolio",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Balanced Growth ETF Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cbge-en.pdf",
+     "bytes": 138472,
+     "sha256": "77731caa9b2d9c48",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-canadian-banks-covered-call-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Canadian Banks Covered Call ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cccb-en.pdf",
+     "bytes": 100589,
+     "sha256": "cc9a7281fe55720a",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-canadian-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Canadian Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccb-en.pdf",
+     "bytes": 153588,
+     "sha256": "fe70ed516ead2b0d",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -157583,6 +158168,29 @@
    ]
   },
   {
+   "id": "cibc::cibc-canadian-high-dividend-covered-call-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Canadian High Dividend Covered Call ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccdc-en.pdf",
+     "bytes": 100606,
+     "sha256": "2c5a9c7c293850d3",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "cibc::cibc-canadian-short-term-bond-index-etf",
    "family": "cibc",
    "family_name": "CIBC Asset Management",
@@ -157614,6 +158222,121 @@
    "years": [
     2025,
     2024
+   ]
+  },
+  {
+   "id": "cibc::cibc-clean-energy-index-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Clean Energy Index ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccln-en.pdf",
+     "bytes": 90817,
+     "sha256": "29f7201092784d8e",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-conservative-etf-portfolio",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Conservative ETF Portfolio",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccep-en.pdf",
+     "bytes": 138350,
+     "sha256": "2f3400ac5212cf83",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-conservative-fixed-income-pool",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Conservative Fixed Income Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccns-en.pdf",
+     "bytes": 202833,
+     "sha256": "273e02a1a1456b61",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-core-fixed-income-pool",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Core Fixed Income Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccfi-en.pdf",
+     "bytes": 202492,
+     "sha256": "7a92c71c5331b8df",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-core-plus-fixed-income-pool",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Core Plus Fixed Income Pool",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cpls-en.pdf",
+     "bytes": 202764,
+     "sha256": "2bc0d3ab5b56fb24",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -157743,6 +158466,29 @@
    ]
   },
   {
+   "id": "cibc::cibc-income-advantage-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Income Advantage Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cclo-en.pdf",
+     "bytes": 149462,
+     "sha256": "994c1747dda98a0e",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "cibc::cibc-international-equity-etf",
    "family": "cibc",
    "family_name": "CIBC Asset Management",
@@ -157853,18 +158599,18 @@
    "tickers": [],
    "statements": [
     {
-     "period_end": "2025-06-30",
-     "tax_year": 2025,
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
      "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cemi-en.pdf",
-     "bytes": 93548,
-     "sha256": "68df224da4ddf868",
+     "bytes": 93691,
+     "sha256": "cf2b587456acc36d",
      "confidence": 15,
      "fmt": "pdf"
     }
    ],
    "duplicates_hidden": 0,
    "years": [
-    2025
+    2026
    ]
   },
   {
@@ -157899,18 +158645,18 @@
    "tickers": [],
    "statements": [
     {
-     "period_end": "2025-06-30",
-     "tax_year": 2025,
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
      "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccad-en.pdf",
-     "bytes": 93502,
-     "sha256": "f72e911b88c9fac2",
+     "bytes": 102098,
+     "sha256": "9c2f50280ac07fee",
      "confidence": 15,
      "fmt": "pdf"
     }
    ],
    "duplicates_hidden": 0,
    "years": [
-    2025
+    2026
    ]
   },
   {
@@ -158016,6 +158762,167 @@
    ]
   },
   {
+   "id": "cibc::cibc-short-term-income-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Short-Term Income Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-csti-en.pdf",
+     "bytes": 153691,
+     "sha256": "09d4ebf3f87b11dd",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-sustainable-balanced-growth-solution",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Sustainable Balanced Growth Solution",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cslg-en.pdf",
+     "bytes": 115997,
+     "sha256": "71ce9425f06c7ae1",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-sustainable-balanced-solution",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Sustainable Balanced Solution",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-csbl-en.pdf",
+     "bytes": 134728,
+     "sha256": "4d4458659e5d51a0",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-sustainable-canadian-core-plus-bond-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Sustainable Canadian Core Plus Bond Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cscp-en.pdf",
+     "bytes": 148953,
+     "sha256": "f92ee2c3b1a15ea8",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-sustainable-canadian-equity-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Sustainable Canadian Equity Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-csce-en.pdf",
+     "bytes": 107142,
+     "sha256": "16b52db07ff5ecd7",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-sustainable-conservative-balanced-solution",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Sustainable Conservative Balanced Solution",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cscb-en.pdf",
+     "bytes": 129259,
+     "sha256": "f3f423fcf95b6d35",
+     "confidence": 14,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::cibc-sustainable-global-equity-fund",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC Sustainable Global Equity Fund",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-csge-en.pdf",
+     "bytes": 99256,
+     "sha256": "7607b2af5ce8e3fc",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "cibc::cibc-u-s-equity-index-etf",
    "family": "cibc",
    "family_name": "CIBC Asset Management",
@@ -158074,6 +158981,29 @@
    ]
   },
   {
+   "id": "cibc::cibc-u-s-high-dividend-covered-call-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "CIBC U.S. High Dividend Covered Call ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cudc-en.pdf",
+     "bytes": 110719,
+     "sha256": "dacf117106d92773",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
    "id": "cibc::cibc-usd-premium-cash-management-etf",
    "family": "cibc",
    "family_name": "CIBC Asset Management",
@@ -158082,18 +159012,110 @@
    "tickers": [],
    "statements": [
     {
-     "period_end": "2025-06-30",
-     "tax_year": 2025,
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
      "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-cusdu-en.pdf",
-     "bytes": 90759,
-     "sha256": "6c4dbb4400885e6c",
+     "bytes": 101379,
+     "sha256": "eb3aa359538ac897",
      "confidence": 15,
      "fmt": "pdf"
     }
    ],
    "duplicates_hidden": 0,
    "years": [
-    2025
+    2026
+   ]
+  },
+  {
+   "id": "cibc::counterpoint-global-cibc-global-permanence-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Counterpoint Global CIBC Global Permanence ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccgp-en.pdf",
+     "bytes": 90945,
+     "sha256": "c0645aa4d865fbd7",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::counterpoint-global-cibc-international-permanence-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Counterpoint Global CIBC International Permanence ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccip-en.pdf",
+     "bytes": 91000,
+     "sha256": "69f7c20c8a9a9fcb",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::counterpoint-global-cibc-u-s-large-cap-growth-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Counterpoint Global CIBC U.S. Large Cap Growth ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccul-en.pdf",
+     "bytes": 91028,
+     "sha256": "7cbc24b797339444",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
+   ]
+  },
+  {
+   "id": "cibc::counterpoint-global-cibc-u-s-small-cap-growth-etf",
+   "family": "cibc",
+   "family_name": "CIBC Asset Management",
+   "country": "CA",
+   "name": "Counterpoint Global CIBC U.S. Small Cap Growth ETF",
+   "tickers": [],
+   "statements": [
+    {
+     "period_end": "2026-06-30",
+     "tax_year": 2026,
+     "url": "https://www.cibc.com/content/dam/personal_banking/investments/pdfs/mutual_funds/reporting_and_governance/pfic-etf-ccus-en.pdf",
+     "bytes": 91039,
+     "sha256": "4df7f3fc219c3ea0",
+     "confidence": 15,
+     "fmt": "pdf"
+    }
+   ],
+   "duplicates_hidden": 0,
+   "years": [
+    2026
    ]
   },
   {
@@ -184381,11 +185403,12 @@
     {
      "period_end": "2023-12-31",
      "tax_year": 2023,
-     "url": "https://www.mawer.com/assets/Documents/MMGF-Mawer-Tax-Effective-Balanced-Fund-PFIC-Reporting-Dec-31-2023.pdf",
+     "url": "https://web.archive.org/web/20240420035840/https://www.mawer.com/assets/Documents/MMGF-Mawer-Tax-Effective-Balanced-Fund-PFIC-Reporting-Dec-31-2023.pdf",
      "bytes": 81044,
      "sha256": "4cf06ebd704e3e8c",
      "confidence": 11,
-     "fmt": "pdf"
+     "fmt": "pdf",
+     "archived": "2024-04-20"
     },
     {
      "period_end": "2022-12-31",
@@ -229450,15 +230473,15 @@
    "name": "Mackenzie Investments",
    "mode": "static",
    "hub": "https://www.mackenzieinvestments.com/en/legal-and-privacy/passive-foreign-investment-company-statements",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 209,
    "candidates": 209,
    "message": "hub needed browser",
    "derived_names": 0,
-   "from_cache": 199,
-   "requests": 10,
-   "unchanged": 9,
+   "from_cache": 197,
+   "requests": 12,
+   "unchanged": 11,
    "seconds": 17
   },
   {
@@ -229466,23 +230489,23 @@
    "name": "TD Asset Management",
    "mode": "static",
    "hub": "https://www.td.com/ca/en/asset-management/resources/pfic-reporting",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 417,
    "candidates": 417,
    "message": "",
    "derived_names": 0,
-   "from_cache": 396,
-   "requests": 21,
-   "unchanged": 20,
-   "seconds": 8
+   "from_cache": 398,
+   "requests": 19,
+   "unchanged": 18,
+   "seconds": 7
   },
   {
    "id": "vanguard-ca",
    "name": "Vanguard Investments Canada",
    "mode": "static",
    "hub": "https://www.vanguard.ca/en/tools-and-resources/tax-centre",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 182,
    "candidates": 188,
@@ -229490,9 +230513,9 @@
    "derived_names": 0,
    "skipped_old": 148,
    "delisted": 75,
-   "from_cache": 172,
-   "requests": 16,
-   "unchanged": 10,
+   "from_cache": 173,
+   "requests": 15,
+   "unchanged": 8,
    "seconds": 6
   },
   {
@@ -229500,91 +230523,91 @@
    "name": "Russell Investments Canada",
    "mode": "static",
    "hub": "https://russellinvestments.com/content/ri/ca/en/legal/pfic.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 242,
    "candidates": 242,
    "message": "",
    "derived_names": 0,
-   "from_cache": 230,
-   "requests": 12,
-   "unchanged": 11,
-   "seconds": 4
+   "from_cache": 229,
+   "requests": 13,
+   "unchanged": 12,
+   "seconds": 5
   },
   {
    "id": "ci-gam",
    "name": "CI Global Asset Management",
    "mode": "static",
    "hub": "https://funds.cifinancial.com/en/funds/pfic-documents",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 12595,
    "candidates": 12649,
-   "message": "",
+   "message": "hub needed browser",
    "derived_names": 0,
-   "skipped_old": 136,
-   "from_cache": 12034,
-   "requests": 615,
+   "delisted": 12604,
+   "from_cache": 12055,
+   "requests": 594,
    "unchanged": 0,
-   "seconds": 214
+   "seconds": 219
   },
   {
    "id": "mawer",
    "name": "Mawer Investment Management",
    "mode": "static",
    "hub": "https://www.mawer.com/documents",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 67,
    "candidates": 81,
    "message": "",
    "derived_names": 0,
    "delisted": 14,
-   "from_cache": 76,
-   "requests": 6,
-   "unchanged": 1,
-   "archived": 34,
-   "seconds": 4
+   "from_cache": 69,
+   "requests": 13,
+   "unchanged": 4,
+   "archived": 35,
+   "seconds": 7
   },
   {
    "id": "cibc",
    "name": "CIBC Asset Management",
    "mode": "static",
    "hub": "https://www.cibc.com/en/personal-banking/investments/mutual-funds/reporting-and-governance/etf-pfic-annual-statement.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
-   "statements": 37,
-   "candidates": 20,
+   "statements": 82,
+   "candidates": 66,
    "message": "",
    "derived_names": 0,
    "from_cache": 17,
-   "requests": 3,
-   "unchanged": 2,
+   "requests": 49,
+   "unchanged": 0,
    "archived": 17,
-   "seconds": 1
+   "seconds": 17
   },
   {
    "id": "blackrock-ishares-ca",
    "name": "BlackRock / iShares Canada",
    "mode": "static",
    "hub": "https://www.blackrock.com/ca/investors/en/resources/tax-information-centre",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 288,
    "candidates": 864,
    "message": "",
    "derived_names": 72,
-   "from_cache": 812,
-   "requests": 52,
-   "unchanged": 16,
-   "seconds": 19
+   "from_cache": 816,
+   "requests": 48,
+   "unchanged": 12,
+   "seconds": 17
   },
   {
    "id": "capitalgroup-ca",
    "name": "Capital Group Canada",
    "mode": "static",
    "hub": "https://www.capitalgroup.com/advisor/ca/en/service/tax-centre.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 16,
    "candidates": 16,
@@ -229596,16 +230619,16 @@
    "name": "Fidelity Investments Canada",
    "mode": "static",
    "hub": "https://www.fidelity.ca/en/pfic_etf_statements/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 213,
    "candidates": 213,
    "message": "",
    "derived_names": 0,
    "skipped_old": 36,
-   "from_cache": 201,
-   "requests": 12,
-   "unchanged": 11,
+   "from_cache": 200,
+   "requests": 13,
+   "unchanged": 12,
    "seconds": 5
   },
   {
@@ -229613,7 +230636,7 @@
    "name": "iA Clarington Investments",
    "mode": "static",
    "hub": "https://iaclarington.com/applicationsandforms/pficstatements",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 80,
    "candidates": 80,
@@ -229625,36 +230648,36 @@
    "name": "Renaissance Investments (CIBC)",
    "mode": "static",
    "hub": "https://www.renaissanceinvestments.ca/reporting-governance/pfic",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 565,
    "candidates": 565,
    "message": "",
    "derived_names": 0,
    "delisted": 5,
-   "from_cache": 536,
-   "requests": 29,
-   "unchanged": 28,
-   "seconds": 10
+   "from_cache": 541,
+   "requests": 24,
+   "unchanged": 23,
+   "seconds": 9
   },
   {
    "id": "hamilton-etfs",
    "name": "Hamilton ETFs",
    "mode": "browser",
    "hub": "https://hamiltonetfs.com/tax-information/",
-   "checked": "2026-12-29",
-   "status": "ok",
-   "statements": 58,
+   "checked": "2026-12-30",
+   "status": "empty",
+   "statements": 0,
    "candidates": 3,
-   "message": "",
-   "seconds": 14
+   "message": "no statement tables found on the listed pages",
+   "seconds": 12
   },
   {
    "id": "rbc-gam",
    "name": "RBC Global Asset Management / PH&N",
    "mode": "browser",
    "hub": "https://www.rbcgam.com/en/ca/products/pfic-reporting",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 921,
    "candidates": 921,
@@ -229663,48 +230686,49 @@
    "from_cache": 876,
    "requests": 45,
    "unchanged": 44,
-   "seconds": 32
+   "seconds": 37
   },
   {
    "id": "bmo-gam",
    "name": "BMO Global Asset Management",
    "mode": "static",
    "hub": "https://bmogam.com/ca-en/resources/legal-and-regulatory-documents/pfic/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 217,
    "candidates": 217,
    "message": "hub needed curl",
    "derived_names": 0,
    "skipped_old": 2,
-   "from_cache": 196,
-   "requests": 21,
+   "from_cache": 191,
+   "requests": 26,
    "unchanged": 0,
-   "seconds": 68
+   "seconds": 70
   },
   {
    "id": "manulife-im",
    "name": "Manulife Investment Management",
    "mode": "browser",
    "hub": "https://www.manulifeim.com/retail/ca/en/regulatory/passive-foreign-investment-company-pfic",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 104,
    "candidates": 61,
-   "message": "",
+   "message": "hub needed curl",
    "derived_names": 0,
    "from_cache": 57,
+   "pdf_transport": "curl",
    "requests": 4,
-   "unchanged": 3,
+   "unchanged": 0,
    "archived": 43,
-   "seconds": 54
+   "seconds": 75
   },
   {
    "id": "globalx-ca",
    "name": "Global X Investments Canada (formerly Horizons)",
    "mode": "browser",
    "hub": "https://www.globalx.ca/pfic",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 2,
    "candidates": 2,
@@ -229714,31 +230738,31 @@
    "from_cache": 2,
    "requests": 0,
    "unchanged": 0,
-   "seconds": 13
+   "seconds": 12
   },
   {
    "id": "purpose",
    "name": "Purpose Investments",
    "mode": "static",
    "hub": "https://www.purposeinvest.com/funds",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 81,
    "candidates": 81,
    "message": "hub needed browser",
    "derived_names": 0,
    "delisted": 2,
-   "from_cache": 70,
-   "requests": 11,
-   "unchanged": 10,
-   "seconds": 1438
+   "from_cache": 73,
+   "requests": 8,
+   "unchanged": 7,
+   "seconds": 1419
   },
   {
    "id": "sunlife-gi",
    "name": "Sun Life Global Investments",
    "mode": "static",
    "hub": "https://www.sunlifeglobalinvestments.com/en/resources/regulatory-documents/#regulatorydocuments-id-4",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "request",
    "statements": 0,
    "candidates": 0,
@@ -229750,7 +230774,7 @@
    "name": "PIMCO Canada",
    "mode": "browser",
    "hub": "https://www.pimco.com/ca/en/resources/tax-center",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "manual",
    "statements": 0,
    "candidates": 0,
@@ -229762,18 +230786,18 @@
    "name": "Dimensional Fund Advisors Canada",
    "mode": "static",
    "hub": "https://www.dimensional.com/ca-en/document-center",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "empty",
    "statements": 19,
    "candidates": 19,
-   "message": "hub reachable but it listed no documents tonight; 19 cached statement(s) kept (document API answered with 253448 bytes but no statement links)",
-   "detail": "document API answered with 253448 bytes but no statement links",
+   "message": "hub reachable but it listed no documents tonight; 19 cached statement(s) kept (document API answered with 255411 bytes but no statement links)",
+   "detail": "document API answered with 255411 bytes but no statement links",
    "derived_names": 0,
    "delisted": 19,
-   "from_cache": 17,
-   "requests": 2,
-   "unchanged": 1,
-   "seconds": 3,
+   "from_cache": 16,
+   "requests": 3,
+   "unchanged": 2,
+   "seconds": 2,
    "known_issue": "some nights lists nothing when read from GitHub's US servers; statements already collected are kept"
   },
   {
@@ -229781,23 +230805,23 @@
    "name": "Evolve ETFs",
    "mode": "static",
    "hub": "https://evolveetfs.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 6,
    "candidates": 6,
    "message": "",
    "derived_names": 0,
-   "from_cache": 6,
-   "requests": 0,
+   "from_cache": 5,
+   "requests": 1,
    "unchanged": 0,
-   "seconds": 70
+   "seconds": 32
   },
   {
    "id": "bridgehouse",
    "name": "Bridgehouse Asset Managers (incl. GQG Partners funds)",
    "mode": "static",
    "hub": "https://www.bridgehousecanada.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -229809,24 +230833,24 @@
    "name": "Dynamic Funds (1832 Asset Management)",
    "mode": "static",
    "hub": "https://dynamic.ca/en/regulatory/statutory-documents-applications-and-forms/pfic-irs.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 379,
    "candidates": 383,
    "message": "",
    "derived_names": 0,
    "delisted": 378,
-   "from_cache": 361,
-   "requests": 22,
-   "unchanged": 21,
-   "seconds": 8
+   "from_cache": 365,
+   "requests": 18,
+   "unchanged": 17,
+   "seconds": 7
   },
   {
    "id": "franklin-templeton-ca",
    "name": "Franklin Templeton Canada",
    "mode": "static",
    "hub": "https://www.franklintempleton.ca/en-ca/resources/forms/pfic-annual-information-statements",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 67,
    "candidates": 67,
@@ -229838,25 +230862,25 @@
    "name": "NEI Investments (Aviso)",
    "mode": "static",
    "hub": "https://www.neiinvestments.com/investment-products/fund-resources/fund-financials.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 123,
    "candidates": 41,
    "message": "",
    "derived_names": 0,
    "skipped_old": 4,
-   "from_cache": 39,
-   "requests": 2,
+   "from_cache": 35,
+   "requests": 6,
    "unchanged": 0,
    "archived": 82,
-   "seconds": 3
+   "seconds": 5
   },
   {
    "id": "starlight",
    "name": "Starlight Capital",
    "mode": "static",
    "hub": "https://starlightcapital.com/en/prices/documents?category=Tax+Information",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 27,
    "candidates": 27,
@@ -229865,22 +230889,22 @@
    "from_cache": 26,
    "requests": 1,
    "unchanged": 0,
-   "seconds": 3
+   "seconds": 2
   },
   {
    "id": "ninepoint",
    "name": "Ninepoint Partners",
    "mode": "static",
    "hub": "https://www.ninepoint.com/pfic-annual-information-statements/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 25,
    "candidates": 25,
    "message": "",
    "derived_names": 0,
-   "from_cache": 23,
-   "requests": 2,
-   "unchanged": 1,
+   "from_cache": 22,
+   "requests": 3,
+   "unchanged": 2,
    "seconds": 1
   },
   {
@@ -229888,40 +230912,40 @@
    "name": "National Bank Investments",
    "mode": "static",
    "hub": "https://www.nbinvestments.ca/regulatory-documents/pfic-statements.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 475,
    "candidates": 475,
    "message": "",
    "derived_names": 0,
-   "from_cache": 457,
-   "requests": 18,
-   "unchanged": 5,
-   "seconds": 7
+   "from_cache": 454,
+   "requests": 21,
+   "unchanged": 8,
+   "seconds": 8
   },
   {
    "id": "sprott",
    "name": "Sprott",
    "mode": "static",
    "hub": "https://sprott.com/investment-strategies/exchange-listed-products/physical-bullion-funds/tax-guide/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 33,
    "candidates": 33,
    "message": "",
    "derived_names": 0,
-   "from_cache": 31,
-   "requests": 2,
-   "unchanged": 1,
+   "from_cache": 33,
+   "requests": 0,
+   "unchanged": 0,
    "archived": 5,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "id": "lysander",
    "name": "Lysander Funds",
    "mode": "static",
    "hub": "https://www.lysanderfunds.com/passive-foreign-investment-company-pfic/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 5,
    "candidates": 5,
@@ -229933,23 +230957,23 @@
    "name": "Desjardins Funds",
    "mode": "static",
    "hub": "https://www.fondsdesjardins.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 3,
    "candidates": 6,
    "message": "",
    "derived_names": 0,
-   "from_cache": 5,
-   "requests": 1,
+   "from_cache": 6,
+   "requests": 0,
    "unchanged": 0,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "id": "guardian",
    "name": "Guardian Capital",
    "mode": "static",
    "hub": "https://www.guardiancapital.com/investmentsolutions/reg-documents/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 5,
    "candidates": 5,
@@ -229965,23 +230989,23 @@
    "name": "Harvest ETFs",
    "mode": "static",
    "hub": "https://harvestportfolios.com/products/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "ok",
    "statements": 116,
    "candidates": 215,
    "message": "",
    "derived_names": 0,
-   "from_cache": 208,
-   "requests": 7,
-   "unchanged": 6,
-   "seconds": 57
+   "from_cache": 209,
+   "requests": 6,
+   "unchanged": 5,
+   "seconds": 56
   },
   {
    "id": "agf",
    "name": "AGF Investments",
    "mode": "static",
    "hub": "https://www.agf.com/ca/en/resources/tax-information/index.jsp",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -229993,7 +231017,7 @@
    "name": "Invesco Canada",
    "mode": "static",
    "hub": "https://www.invesco.com/ca/en/insights/all-about-PFIC-rules.html",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -230005,7 +231029,7 @@
    "name": "Scotia Global Asset Management (ScotiaFunds, Scotia ETFs)",
    "mode": "static",
    "hub": "https://www.scotiafunds.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -230017,7 +231041,7 @@
    "name": "Fiera Capital",
    "mode": "static",
    "hub": "https://www.fieracapital.com/en/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -230029,7 +231053,7 @@
    "name": "Beutel Goodman",
    "mode": "static",
    "hub": "https://www.beutelgoodman.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -230041,7 +231065,7 @@
    "name": "Picton Mahoney Asset Management",
    "mode": "static",
    "hub": "https://www.pictonmahoney.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
@@ -230053,7 +231077,7 @@
    "name": "FERIQUE Fund Management",
    "mode": "static",
    "hub": "https://www.ferique.com/en",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "none",
    "statements": 0,
    "candidates": 0,
